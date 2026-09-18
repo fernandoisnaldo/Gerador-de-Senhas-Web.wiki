@@ -14,7 +14,9 @@ Nota: Quem quiser fornecer tradução, basta pegar um desses esqueletos de lingu
 
 Função: Redireciona com JavaScript incorporado para um esqueletos de linguagem.
 
-Em caso de falha: Exibe link para setLang.html para facilitar o trabalho do SEO engine, mas também aviso de que JavaScript é requerido.
+Em caso de idioma ausente: Redireciona para en_US.html.
+
+Em caso de falha por não execução de JavaScript: Exibe link para setLang.html como conveniência para o SEO, mas também um aviso de que JavaScript é requerido
 
 **setLang.html:** Menu de idiomas
 
