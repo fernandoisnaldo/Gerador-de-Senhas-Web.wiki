@@ -20,7 +20,7 @@ Em caso de falha: Exibe link para setLang.html para facilitar o trabalho do SEO 
 
 Função: Exibe uma lista estática de links para os esqueletos de linguagem.
 
-Nota importante: Ao adicionar um novo esqueleto de linguagem, tanto o main.js quanto o setLang.html deverão ser editados para incluir o idioma visivelmente ao público.
+Nota importante: Ao adicionar um novo esqueleto de linguagem, tanto o **index.html** quanto o **setLang.html** deverão ser editados para incluir o idioma visivelmente ao público.
 
 **main.js:** Núcleo do programa de Geração de Senhas.
 
