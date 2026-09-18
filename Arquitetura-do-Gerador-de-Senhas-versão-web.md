@@ -24,7 +24,7 @@ Função: Exibe uma lista estática de links para os **esqueletos de linguagem**
 
 Este menu também pode ser acessado a partir dos **esqueletos de linguagem**, como uma conveniência para o usuário.
 
-Nota importante: Ao adicionar um novo **esqueleto de linguagem**, tanto o **index.html** quanto o **setLang.html** deverão ser editados que a nova versão traduzida se torne visível ao público.
+**Nota importante:** Ao adicionar um novo **esqueleto de linguagem**, tanto o **index.html** quanto o **setLang.html** deverão ser editados que a nova versão traduzida se torne visível ao público.
 
 **main.js:** Núcleo do programa de geração de senhas.
 
