@@ -20,6 +20,8 @@ Em caso de falha: Exibe link para setLang.html para facilitar o trabalho do SEO 
 
 Função: Exibe uma lista estática de links para os esqueleto de linguagem.
 
+Este menu também pode ser acessado a partir de outros esqueletos de linguagem.
+
 Nota importante: Ao adicionar um novo esqueleto de linguagem, tanto o **index.html** quanto o **setLang.html** deverão ser editados para incluir o idioma visivelmente ao público.
 
 **main.js:** Núcleo do programa de Geração de Senhas.
@@ -33,4 +35,5 @@ main.js só é usado em esqueletos de linguagem.
 Função: Implementa decoração básica e algumas ocultações funcionais que depois são manipulados via main.js.
 
 style.css é usado em esqueletos de linguagem e em setLang.html
+
 
