@@ -4,6 +4,6 @@ Passo 1: Copia um esqueleto de linguagem (eg: en_US.html) e renomeia a cópia (e
 
 Passo 2: Edite os textos da cópia (eg:fr_FR) para ter uma nova roupa para falantes do idioma (eg: francês)
 
-Passo 3: Edite setLang.html para adicionar um link ao texto do novo documento.
+Passo 3: Edite setLang.html para adicionar um link de referência relativa ao novo documento.
 
 Passo 4: Edite index.html para adicionar o suporte ao redirecionamento automático para o novo idioma.
