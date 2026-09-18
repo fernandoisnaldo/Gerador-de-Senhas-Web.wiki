@@ -18,7 +18,7 @@ Função: Redireciona com JavaScript incorporado para um esqueletos de linguagem
 
 Em caso de idioma ausente: Redireciona para o esqueleto de linguagem **en_US.html**.
 
-Em caso de falha por não execução de JavaScript: Exibe link para **setLang.html** como conveniência para o SEO, mas também um aviso ao usuário de que JavaScript é requerido
+Em caso de falha por não execução de JavaScript: Exibe link para **setLang.html**, mas também um aviso ao usuário de que JavaScript é requerido.
 
 ### setLang.html: Menu de idiomas
 
@@ -26,7 +26,7 @@ Função: Exibe uma lista estática de links para os **esqueletos de linguagem**
 
 Este menu também pode ser acessado a partir dos **esqueletos de linguagem**, como uma conveniência para o usuário.
 
-### main.js: Núcleo do programa de geração de senhas.
+### main.js: Núcleo do programa de geração de senhas
 
 Função: Implementa as principais funções lógicas do programa e manipula os esqueletos com linguagem de programação JavaScript.
 
