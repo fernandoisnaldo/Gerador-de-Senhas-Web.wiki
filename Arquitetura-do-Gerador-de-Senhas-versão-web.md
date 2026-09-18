@@ -8,7 +8,7 @@ Função: Exibe os botões, textos e inputs necessários para o usuário interag
 
 Em caso de falha: A aparência fica correta, mas com aviso de que JavaScript é requerido. (requer **main.js** para a funcionalidade de gerar senhas)
 
-Nota: Quem quiser fornecer tradução, basta pegar um desses **esqueletos de linguagem** e me fornecer um traduzido. O nosso "método de tradução e localização" é basicamente edição de páginas HTML estáticas, e você pode usar um esqueleto com todas as functions e botões pra criar uma versão traduzida.
+Nota: Quem quiser fornecer tradução, basta pegar um desses **esqueletos de linguagem** e fornecer um traduzido. O nosso "método de tradução e localização" é basicamente edição de páginas HTML estáticas, e você pode inclusive usar um esqueleto com todas as functions e botões pra criar a própria versão traduzida.
 
 **index.html:** Página de redirecionamento de idioma
 
