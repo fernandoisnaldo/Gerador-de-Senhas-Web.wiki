@@ -18,7 +18,7 @@ Em caso de falha: Exibe link para setLang.html para facilitar o trabalho do SEO 
 
 **setLang.html:** Menu de idiomas
 
-Função: Exibe uma lista estática de links para os esqueletos de linguagem.
+Função: Exibe uma lista estática de links para os esqueleto de linguagem.
 
 Nota importante: Ao adicionar um novo esqueleto de linguagem, tanto o **index.html** quanto o **setLang.html** deverão ser editados para incluir o idioma visivelmente ao público.
 
