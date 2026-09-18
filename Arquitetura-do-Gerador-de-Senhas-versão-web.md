@@ -24,7 +24,7 @@ Este menu também pode ser acessado a partir dos esqueletos de linguagem, como u
 
 Nota importante: Ao adicionar um novo esqueleto de linguagem, tanto o **index.html** quanto o **setLang.html** deverão ser editados para incluir o idioma visivelmente ao público.
 
-**main.js:** Núcleo do programa de Geração de Senhas.
+**main.js:** Núcleo do programa de geração de senhas.
 
 Função: Implementa as principais funções do programa e manipula os esqueletos com linguagem de programação JavaScript.
 
