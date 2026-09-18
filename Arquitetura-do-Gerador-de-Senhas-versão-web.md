@@ -28,7 +28,7 @@ Este menu também pode ser acessado a partir dos **esqueletos de linguagem**, co
 
 ### main.js: Núcleo do programa de geração de senhas
 
-Função: Implementa as principais funções lógicas do programa e manipula o **esqueleto com linguagem** utilizado de programação JavaScript.
+Função: Implementa as principais funções lógicas do programa e manipula o **esqueleto com linguagem** utilizado com programação JavaScript.
 
 **main.js** só é usado em **esqueletos de linguagem**.
 
