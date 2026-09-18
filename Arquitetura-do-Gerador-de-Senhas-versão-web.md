@@ -12,7 +12,7 @@ Nota: Quem quiser fornecer tradução, basta pegar um desses **esqueletos de lin
 
 **Nota importante:** Ao adicionar um novo **esqueleto de linguagem**, tanto o **index.html** quanto o **setLang.html** deverão ser editados para que a nova versão traduzida se torne visível ao público.
 
-### index.html: Página de redirecionamento de idioma
+### index.html: Página inicial com redirecionamento de idioma
 
 Função: Redireciona com JavaScript incorporado para um esqueletos de linguagem.
 
