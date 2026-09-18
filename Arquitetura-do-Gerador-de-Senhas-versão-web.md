@@ -2,7 +2,7 @@ Este é um programa simples, sem nenhuma dependência externa que não seja o mo
 
 A arquitetura do Gerador de Senhas versão web, é composto pelos seguintes componentes:
 
-### Esqueletos de linguagem: (eg:.**pt_BR.html**, **en_US.html**, **zh_CN.html**, etc)
+### Esqueletos de linguagem: (eg: **pt_BR.html**, **en_US.html**, **zh_CN.html**, etc)
 
 Função: Exibe os botões, textos e inputs necessários para o usuário interagir com o programa, na linguagem indicada pelo nome do documento HTML.
 
