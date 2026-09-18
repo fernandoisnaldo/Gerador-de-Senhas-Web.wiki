@@ -1,4 +1,4 @@
-Este é um programa simples e sem nenhuma dependência externa que não seja o motor de renderização de um navegador moderno.
+Este é um programa simples, sem nenhuma dependência externa que não seja o motor de renderização de um navegador moderno.
 
 A arquitetura do Gerador de Senhas versão web, é composto pelos seguintes componentes:
 
