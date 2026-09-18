@@ -6,7 +6,7 @@ A arquitetura do Gerador de Senhas versão web, é composto pelos seguintes comp
 
 Função: Exibe os botões, textos e inputs necessários para o usuário interagir com o programa, na linguagem indicada pelo nome do documento HTML.
 
-Em caso de falha: A aparência fica correta, mas com aviso de que JavaScript é requerido. (requer main.js)
+Em caso de falha: A aparência fica correta, mas com aviso de que JavaScript é requerido. (requer main.js para a funcionalidade de gerar senhas)
 
 Nota: Quem quiser fornecer tradução, basta pegar um desses esqueletos de linguagem e me fornecer um traduzido. O nosso "método de tradução e localização" é basicamente edição de páginas HTML estáticas, e você pode usar um esqueleto com todas as functions e botões pra criar uma versão traduzida.
 
