@@ -36,6 +36,6 @@ Função: Implementa as principais funções lógicas do programa e manipula os 
 
 Função: Implementa decoração estática e algumas ocultações funcionais que depois são manipulados via **main.js**.
 
-**style.css** é usado em **esqueletos de linguagem **e em **setLang.html**
+**style.css** é usado em **esqueletos de linguagem** e em **setLang.html**
 
 
