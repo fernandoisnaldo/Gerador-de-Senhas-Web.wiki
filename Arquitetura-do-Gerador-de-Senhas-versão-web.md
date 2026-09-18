@@ -3,24 +3,31 @@ Este é um programa simples e sem nenhuma dependência externa que não seja o m
 A arquitetura do Gerador de Senhas versão web, é composto pelos seguintes componentes:
 
 **Esqueletos de linguagem:** (eg:.pt_BR.html, en_US.html, zh_CN.html, etc)
+
 Função: Exibe os botões, textos e inputs necessários para o usuário interagir com o programa, na linguagem indicada pelo nome do documento HTML.
+
 Em caso de falha: A aparência fica correta, mas com aviso de que JavaScript é requerido
 
 Nota: Quem quiser fornecer tradução, basta pegar um desses esqueletos de linguagem e me fornecer um traduzido. O nosso "método de tradução e localização" é basicamente edição de páginas HTML estáticas.
 
 **index.html:** Página de redirecionamento de idioma
+
 Função: Redireciona com JavaScript incorporado para um esqueletos de linguagem.
+
 Em caso de falha: Exibe link setLang.html para facilitar o trabalho do SEO engine e aviso de que JavaScript é requerido.
 
 **setLang.html:** Menu de idiomas
+
 Função: Exibe uma lista estática de links para os esqueletos de linguagem.
 
 **main.js:** Núcleo do programa de Geração de Senhas.
+
 Função: Implementa as principais funções do programa e manipula os esqueletos com linguagem de programação JavaScript.
 
 main.js só é usado em esqueletos de linguagem.
 
 **style.css** Folha de estilo
+
 Função: Implementa decoração básica e algumas ocultações funcionais que depois são manipulados via main.js.
 
 style.css é usado em esqueletos de linguagem e em setLang.html
