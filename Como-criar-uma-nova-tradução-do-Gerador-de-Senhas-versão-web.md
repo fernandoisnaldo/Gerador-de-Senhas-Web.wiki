@@ -6,4 +6,4 @@ Passo 2: Edite os textos da cópia (eg:fr_FR) para ter uma nova roupa para falan
 
 Passo 3: Edite setLang.html para adicionar um link ao texto do novo documento.
 
-Passo 4: Edite index.html para adicionar o suporte ao redirecionamento automático.
+Passo 4: Edite index.html para adicionar o suporte ao redirecionamento automático para o novo idioma.
