@@ -2,7 +2,7 @@ Este passo a passo é mais pra mim, do que para o público, porque eu mesmo poss
 
 Passo 1: Copia qualquer esqueleto de linguagem (en_US.html) e renomeie a cópia (para fr_FR.html).¹
 
-Passo 2: Edite os textos da cópia (fr_FR) para ter uma nova roupa para falantes do idioma (ie: francês)¹
+Passo 2: Edite os textos da cópia (fr_FR) para ter uma nova roupa para falantes do idioma (ie: francês).¹
 
 Passo 3: Edite setLang.html para adicionar um link de referência relativa ao novo documento.
 
