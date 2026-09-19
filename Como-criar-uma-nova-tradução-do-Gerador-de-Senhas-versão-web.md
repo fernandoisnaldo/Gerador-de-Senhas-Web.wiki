@@ -1,6 +1,6 @@
 Este passo a passo é mais pra mim, do que para o público, porque eu mesmo posso esquecer da maracutaia que eu fiz até aqui, então já estou deixando anotado aí pra caso precise.
 
-As localizações são todas relativas, e presumem que todos os documentos .html, .js e .css estão no mesmo diretório.
+As localizações são todas relativas, e presumem que todos os documentos .html, o main.js e o style.css estão no mesmo diretório.
 
 Passo 1: Copia qualquer esqueleto de linguagem (en_US.html) e renomeie a cópia (para fr_FR.html).¹
 
