@@ -14,5 +14,5 @@ Feito 2 passos, você já terá uma tradução funcional para fins de testes
 
 Feito todos os 4 passos, você já terá a tradução completamente suportada pela webui do programa.
 
-1: Os elementos citados nos passos 1 e 2 são meramente exemplos, você pega o esqueleto que você sabe ler melhor e cria o seu próprio
+1: Os elementos citados nos passos 1 e 2 são meramente exemplos, você pega o esqueleto que você sabe ler melhor e cria a tradução para o idioma que sabe escrever.
 
